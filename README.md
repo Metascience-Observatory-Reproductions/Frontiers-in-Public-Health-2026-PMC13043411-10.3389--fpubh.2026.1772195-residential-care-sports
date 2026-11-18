@@ -13,6 +13,10 @@
 Liu S., Wang H., Kong Y. "Supply-demand structural analysis of sports services in Chinese residential care facilities: a cross-sectional study in Zhengzhou." *Frontiers in Public Health* 2026; 14: 1772195 (published 19 March 2026).
 [doi:10.3389/fpubh.2026.1772195](https://doi.org/10.3389/fpubh.2026.1772195) · [Europe PMC](https://europepmc.org/article/PMC/PMC13043411).
 
+## Important
+
+Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
+
 ## Dataset
 
 `Data_Sheet_2.csv` is the paper's supplementary data. The Data availability statement says: "The original contributions presented in the study are included in the article/Supplementary material, further inquiries can be directed to the corresponding author." The CSV has one row per respondent (`id` 1-278), ten characteristics, 20 demand and 20 satisfaction items, and derived columns. `Frontiers-in-Public-Health-2026-PMC13043411-10.3389--fpubh.2026.1772195-residential-care-sports.csv` is that file unchanged.
@@ -176,7 +180,3 @@ cd rngdetect_replay_kit && python replay.py && octave --no-gui --quiet replay.m
 ```
 
 **Funding stated** (Funding). "The author(s) declared that financial support was not received for this work and/or its publication."
-
-## Important
-
-Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
